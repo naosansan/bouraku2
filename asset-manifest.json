@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bouraku2/static/css/main.0a58ef09.css",
+    "main.js": "/bouraku2/static/js/main.11810dee.js",
+    "static/js/453.5ef9f75e.chunk.js": "/bouraku2/static/js/453.5ef9f75e.chunk.js",
+    "index.html": "/bouraku2/index.html",
+    "main.0a58ef09.css.map": "/bouraku2/static/css/main.0a58ef09.css.map",
+    "main.11810dee.js.map": "/bouraku2/static/js/main.11810dee.js.map",
+    "453.5ef9f75e.chunk.js.map": "/bouraku2/static/js/453.5ef9f75e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a58ef09.css",
+    "static/js/main.11810dee.js"
+  ]
+}
